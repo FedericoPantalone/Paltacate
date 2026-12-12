@@ -1,5 +1,9 @@
 # Paltacate · Conversor de archivos
 
+<p align="center">
+  <img src="logo.png" alt="Logo de Paltacate" width="160">
+</p>
+
 Aplicación web para convertir archivos directamente desde el navegador, sin subirlos a un servidor.
 
 ## Abrir la aplicación
