@@ -8,7 +8,7 @@ Aplicación web para convertir archivos directamente desde el navegador, sin sub
 
 ## Abrir la aplicación
 
-Puedes usar la aplicación publicada en GitHub Pages en el siguiente enlace: 🥑[Paltacate](https://FedericoPantalone.github.io/Paltacate/)
+Puedes usar la aplicación publicada en GitHub Pages en el siguiente enlace: [Paltacate](https://FedericoPantalone.github.io/Paltacate/)🥑
 
 También puedes abrir `Paltacate.html` o `index.html` directamente en tu navegador.
 
